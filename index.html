@@ -20,20 +20,49 @@
 <body>
 <div class="pf">
 
-  <div class="pf-nav" data-nav>
-    <nav class="nav" aria-label="Primary">
-      <span class="nav-brand">Md. Rajibul Hassen</span>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#research">Research</a>
-      <a href="mailto:rajibul.ruet@gmail.com?subject=Embedded%20systems%20role" class="btn btn-primary">Hire me</a>
+  <aside class="pf-side" data-side aria-label="Page contents">
+    <div class="pf-side-bar">
+      <a class="pf-side-brand" href="#overview"><strong>Md. Rajibul Hassen</strong><span>Embedded systems engineer</span></a>
+      <button class="pf-side-toggle" type="button" aria-expanded="false" aria-controls="pf-side-list" data-side-toggle>Contents</button>
+    </div>
+    <nav id="pf-side-list" class="pf-side-list" aria-label="Primary">
+      <ol>
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li data-group>
+          <a href="#projects">Projects</a>
+          <ul>
+            <li><a href="#case-railway">Railway gate</a></li>
+            <li><a href="#case-weather">Weather station</a></li>
+            <li><a href="#case-tftp">TFTP_VLAN</a></li>
+            <li><a href="#case-voltage">Voltage protector</a></li>
+            <li><a href="#case-devicemcp">device_mcp</a></li>
+            <li><a href="#robotics">Mud Rover 1.0 &amp; 2.0</a></li>
+            <li><a href="#other-work">Other work</a></li>
+          </ul>
+        </li>
+        <li data-group>
+          <a href="#pcb">PCB design</a>
+          <ul>
+            <li><a href="#pcb-stm32">STM32G030 DevBoard</a></li>
+            <li><a href="#pcb-weather">Weather station boards</a></li>
+            <li><a href="#pcb-railway">Railway boards</a></li>
+            <li><a href="#pcb-mudrover">Mud Rover boards</a></li>
+          </ul>
+        </li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#engagements">Awards &amp; engagements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ol>
+      <a class="btn btn-primary pf-side-cta" href="mailto:rajibul.ruet@gmail.com?subject=Embedded%20systems%20role">Hire me</a>
     </nav>
     <div class="pf-progress-track"><div class="pf-progress" data-progress></div></div>
-  </div>
+  </aside>
 
   <main id="main">
-    <header class="pf-wrap pf-header">
+    <header id="overview" class="pf-wrap pf-header">
       <div class="pf-hero">
         <div>
           <div class="pf-eyebrow pf-anim pf-anim-1">
@@ -87,59 +116,6 @@
         </aside>
       </div>
     </header>
-
-    <div class="pf-marquee" aria-hidden="true">
-      <div class="pf-marquee-track">
-        <div class="pf-marquee-run">
-          <span>C</span><span>&#9670;</span>
-          <span>Python</span><span>&#9670;</span>
-          <span>C++</span><span>&#9670;</span>
-          <span>VxWorks</span><span>&#9670;</span>
-          <span>AVR</span><span>&#9670;</span>
-          <span>ESP32</span><span>&#9670;</span>
-          <span>STM32</span><span>&#9670;</span>
-          <span>UART</span><span>&#9670;</span>
-          <span>I2C</span><span>&#9670;</span>
-          <span>SPI</span><span>&#9670;</span>
-          <span>ADC</span><span>&#9670;</span>
-          <span>PWM</span><span>&#9670;</span>
-          <span>PCB design</span><span>&#9670;</span>
-          <span>Linux</span><span>&#9670;</span>
-          <span>VPP</span><span>&#9670;</span>
-          <span>TFTP</span><span>&#9670;</span>
-          <span>802.1Q</span><span>&#9670;</span>
-          <span>Django</span><span>&#9670;</span>
-          <span>REST</span><span>&#9670;</span>
-          <span>WebSockets</span><span>&#9670;</span>
-          <span>Git</span><span>&#9670;</span>
-          <span>Wireshark</span><span>&#9670;</span>
-        </div>
-        <div class="pf-marquee-run">
-          <span>C</span><span>&#9670;</span>
-          <span>Python</span><span>&#9670;</span>
-          <span>C++</span><span>&#9670;</span>
-          <span>VxWorks</span><span>&#9670;</span>
-          <span>AVR</span><span>&#9670;</span>
-          <span>ESP32</span><span>&#9670;</span>
-          <span>STM32</span><span>&#9670;</span>
-          <span>UART</span><span>&#9670;</span>
-          <span>I2C</span><span>&#9670;</span>
-          <span>SPI</span><span>&#9670;</span>
-          <span>ADC</span><span>&#9670;</span>
-          <span>PWM</span><span>&#9670;</span>
-          <span>PCB design</span><span>&#9670;</span>
-          <span>Linux</span><span>&#9670;</span>
-          <span>VPP</span><span>&#9670;</span>
-          <span>TFTP</span><span>&#9670;</span>
-          <span>802.1Q</span><span>&#9670;</span>
-          <span>Django</span><span>&#9670;</span>
-          <span>REST</span><span>&#9670;</span>
-          <span>WebSockets</span><span>&#9670;</span>
-          <span>Git</span><span>&#9670;</span>
-          <span>Wireshark</span><span>&#9670;</span>
-        </div>
-      </div>
-    </div>
 
     <section id="experience" class="pf-wrap pf-section">
       <div class="pf-section-head" data-reveal>
@@ -853,7 +829,7 @@
       </article>
 
       <div class="pf-other-head" data-reveal>
-        <h3>Robotics</h3>
+        <h3 id="robotics">Robotics</h3>
         <p>Two rovers built for RUET&rsquo;s Robotronics.</p>
       </div>
 
@@ -880,7 +856,7 @@
           </div>
         </article>
 
-        <article class="card pf-card" data-reveal>
+        <article class="card pf-card" id="case-mudrover" data-reveal>
           <figure class="pf-card-figure">
             <img class="grayscale" src="assets/img/mud-rover-2-0-2022.jpg"
                  alt="Mud Rover 2.0: a four-wheel rover with a transparent chassis, blue wheels and a front servo claw, outdoors beside its FlySky transmitter."
@@ -902,12 +878,13 @@
           </p>
           <div class="pf-card-links">
             <a href="https://youtu.be/XKvlyCKd_WU" target="_blank" rel="noreferrer noopener">FlySky test drive</a>
+            <a href="#pcb-mudrover">Controller board</a>
           </div>
         </article>
       </div>
 
       <div class="pf-other-head" data-reveal>
-        <h3>Other work</h3>
+        <h3 id="other-work">Other work</h3>
         <p>Smaller builds and tools that support the same work.</p>
       </div>
 
@@ -1029,9 +1006,256 @@
       </div>
     </section>
 
+    <section id="pcb" class="pf-wrap pf-section">
+      <div class="pf-section-head" data-reveal>
+        <div class="pf-kicker">03 &mdash; PCB design</div>
+        <h2>Seven boards, from hand-etched to Altium.</h2>
+      </div>
+
+      <p class="pf-case-intro" data-reveal>
+        One standalone design, the STM32G030 DevBoard, and the boards behind
+        three projects above. Each card here is the board itself: layout,
+        size and fabrication. The story of the project is in its case study,
+        linked from the card.
+      </p>
+
+      <div class="pf-pcb-grid">
+        <article id="pcb-stm32" class="pf-pcb-card pf-pcb-card-wide pf-pcb-lead" data-reveal>
+          <header class="pf-pcb-card-head">
+            <div class="pf-pcb-meta">2026 &middot; STM32G030 &middot; Altium &middot; four-layer &middot; MIT</div>
+            <h3>STM32G030 DevBoard</h3>
+          </header>
+          <div class="pf-pcb-lead-body">
+            <div class="pf-pcb-lead-copy">
+              <p class="pf-pcb-lead-lede">
+                A 52 &times; 40&nbsp;mm STM32G030F6P6 development board with
+                USB-C power and serial, SWD debug, selectable 3.3/4.7&nbsp;V
+                I&sup2;C and UART rails, and labelled breakouts for I&sup2;C,
+                SPI, UART and ADC.
+              </p>
+              <p>
+                The 12&nbsp;V input runs through a RY8310 synchronous buck to
+                4.7&nbsp;V; an RY6212 LDO derives 3.3&nbsp;V for the MCU.
+                USB-C VBUS can feed the downstream rail through a two-pin link,
+                with D1 blocking backfeed into the buck. A CH340N handles USB
+                serial, a USBLC6-2 clamps D+/D&minus;, and the four LEDs show
+                4.7&nbsp;V, 3.3&nbsp;V, TX and RX.
+              </p>
+              <p>
+                Each I&sup2;C bus has 10&nbsp;k&Omega; pull-ups with TAP jumpers
+                so they can be disconnected; I&sup2;C1, I&sup2;C2 and UART1 each
+                have a 3.3&nbsp;V/4.7&nbsp;V power-select jumper. The complete
+                Altium project, PDFs, Gerbers, drill files and DRC report are
+                published under the MIT license.
+              </p>
+              <div class="pf-card-links">
+                <a href="https://github.com/rajib884/stm32g030-devboard" target="_blank" rel="noreferrer noopener">GitHub repository</a>
+                <a href="assets/docs/stm32g030-devboard-schematic.pdf" target="_blank" rel="noreferrer noopener">Schematic PDF</a>
+                <a href="assets/docs/stm32g030-devboard-pcb.pdf" target="_blank" rel="noreferrer noopener">PCB PDF</a>
+              </div>
+            </div>
+            <figure class="pf-pcb-figure pf-pcb-lead-top">
+              <img src="assets/img/pcb-stm32g030-devboard-top.png"
+                   alt="Altium 3D render of the STM32G030 DevBoard: a 52 by 40 millimetre green four-layer board with USB-C, 12 V barrel jack, STM32G030F6P6, CH340N, power components and 2.54 millimetre headers."
+                   loading="lazy" width="1228" height="945">
+              <figcaption>Top side &middot; Altium 3D render &middot; STM32G030, CH340N, USB-C and 12&nbsp;V jack.
+                <a class="pf-case-open" href="assets/img/pcb-stm32g030-devboard-top.png" target="_blank" rel="noreferrer noopener">Open full-size render &nearr;</a>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="pf-pcb-lead-lower">
+            <figure class="pf-pcb-figure pf-pcb-lead-bottom">
+              <img src="assets/img/pcb-stm32g030-devboard-bottom.png"
+                   alt="Bottom-copper view of the STM32G030 DevBoard: a four-layer green board with routed traces, ground stitching vias, connector pads and mounting holes."
+                   loading="lazy" width="1228" height="945">
+              <figcaption>Bottom copper &middot; Altium 2D view &middot; four-layer stack &middot; 79 vias.
+                <a class="pf-case-open" href="assets/img/pcb-stm32g030-devboard-bottom.png" target="_blank" rel="noreferrer noopener">Open full-size view &nearr;</a>
+              </figcaption>
+            </figure>
+            <div class="pf-pcb-lead-side">
+              <ul class="pf-pcb-specs">
+                <li><strong>MCU</strong> STM32G030F6P6 &middot; Cortex-M0+ 64&nbsp;MHz &middot; 32&nbsp;KB flash &middot; 8&nbsp;KB SRAM &middot; TSSOP-20</li>
+                <li><strong>Power</strong> USB-C VBUS or 12&nbsp;V barrel &middot; RY8310 buck to 4.7&nbsp;V &middot; RY6212 LDO to 3.3&nbsp;V</li>
+                <li><strong>I/O</strong> SWD &middot; UART1 &middot; I&sup2;C1/I&sup2;C2 with 10&nbsp;k&Omega; pull-ups &middot; SPI1/SPI2 &middot; 6-channel ADC &middot; 2.54&nbsp;mm headers</li>
+                <li><strong>Board</strong> 52.0 &times; 40.0&nbsp;mm &middot; four layers &middot; 61 footprints &middot; 79 vias &middot; 1.5&nbsp;mm corner radius</li>
+                <li><strong>Fabrication</strong> 0.3&nbsp;mm min drill/trace &middot; 0.254&nbsp;mm clearance &middot; 146 holes (7 slots) &middot; Gerber X2 &middot; NC drill</li>
+                <li><strong>Checks</strong> 0 clearance, short or unrouted DRC violations &middot; three intentional CN1 slot warnings</li>
+                <li><strong>Project</strong> Altium Designer 24.10.1 &middot; project STM32_DevKit &middot; repo STM32G030 DevBoard &middot; MIT</li>
+              </ul>
+              <div class="pf-pcb-stack">
+                <span class="pf-pcb-stack-head">Layer stack</span>
+                <span class="pf-pcb-stack-num">1</span><span>Top &middot; signal</span>
+                <span class="pf-pcb-stack-num">2</span><span>PWR &middot; plane</span>
+                <span class="pf-pcb-stack-num">3</span><span>GND &middot; plane</span>
+                <span class="pf-pcb-stack-num">4</span><span>Bottom &middot; signal</span>
+              </div>
+            </div>
+          </div>
+        </article>
+        <article id="pcb-weather" class="pf-pcb-card" data-reveal>
+          <header class="pf-pcb-card-head">
+            <div class="pf-pcb-meta">2022 &middot; Weather station &middot; two-layer</div>
+            <h3>Main board + sensor board</h3>
+          </header>
+          <div class="pf-pcb-layouts">
+            <figure class="pf-pcb-figure">
+              <img src="assets/img/pcb-weather-main.svg"
+                   alt="EAGLE layout of the weather-station main board: a 79 by 91 millimetre two-layer through-hole board with an ESP32, ATmega328P, TFT, microSD and sensor headers."
+                   loading="lazy" width="632" height="726">
+              <figcaption>Main board &middot; 79.0 &times; 90.8&nbsp;mm &middot; 17 parts &middot; 33 signals.
+                <a class="pf-case-open" href="assets/img/pcb-weather-main.svg" target="_blank" rel="noreferrer noopener">Open layout &nearr;</a>
+              </figcaption>
+            </figure>
+            <figure class="pf-pcb-figure">
+              <img src="assets/img/pcb-weather-sensor.svg"
+                   alt="EAGLE layout of the weather-station sensor board: a 61 by 52 millimetre two-layer through-hole board with three TCRT5000 sensor pairs, LM339 comparators, LEDs and a threshold trimmer."
+                   loading="lazy" width="485" height="416">
+              <figcaption>Sensor board &middot; 60.6 &times; 52.1&nbsp;mm &middot; 26 parts &middot; 17 signals &middot; 2 vias.
+                <a class="pf-case-open" href="assets/img/pcb-weather-sensor.svg" target="_blank" rel="noreferrer noopener">Open layout &nearr;</a>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="pf-pcb-card-body">
+            <p>
+              The main board takes the ESP32, ATmega328P, ILI9225 TFT, microSD
+              and sensor headers; the sensor board takes three TCRT5000
+              reflective pairs, an LM339 quad comparator, indicator LEDs and a
+              threshold trimmer. Both are through-hole and fully routed, with a
+              bottom-copper ground pour.
+            </p>
+            <ul class="pf-pcb-specs">
+              <li><strong>Fabrication</strong> Toner transfer: laser print on glossy paper, heat transfer, etch, drill, populate, continuity check</li>
+              <li><strong>Source</strong> EAGLE 9.6.2 &middot; two layers &middot; bottom GND pour</li>
+            </ul>
+          </div>
+          <figure class="pf-pcb-photo">
+            <img class="grayscale" src="assets/img/weather-pcb.jpg"
+                 alt="Fabricated weather-station main board with etched copper traces and the roll number 1704015."
+                 loading="lazy" width="885" height="768">
+            <figcaption>Fabricated main board, etched and drilled in-house from the EAGLE layout.
+              <a class="pf-case-open" href="assets/img/weather-pcb.jpg" target="_blank" rel="noreferrer noopener">Open photo &nearr;</a>
+            </figcaption>
+          </figure>
+          <div class="pf-card-links">
+            <a href="#case-weather">Weather-station case</a>
+            <a href="https://github.com/rajib884/WeatherStationHardware" target="_blank" rel="noreferrer noopener">Hardware repository</a>
+          </div>
+        </article>
+
+        <article id="pcb-railway" class="pf-pcb-card" data-reveal>
+          <header class="pf-pcb-card-head">
+            <div class="pf-pcb-meta">2020 &middot; Railway crossing &middot; single-sided</div>
+            <h3>Detector + gate controller</h3>
+          </header>
+          <div class="pf-pcb-layouts">
+            <figure class="pf-pcb-figure">
+              <img src="assets/img/pcb-railway-detector.png"
+                   alt="Railway detector board layout: a single-sided through-hole board with an ATtiny45, two IR pairs, a 44E402 Hall sensor, op-amps and a Bluetooth header."
+                   loading="lazy" width="1400" height="504">
+              <figcaption>Detector board &middot; ATtiny45 &middot; two IR pairs + 44E402 Hall sensor.
+                <a class="pf-case-open" href="assets/img/pcb-railway-detector.png" target="_blank" rel="noreferrer noopener">Open layout &nearr;</a>
+              </figcaption>
+            </figure>
+            <figure class="pf-pcb-figure">
+              <img src="assets/img/pcb-railway-gate.png"
+                   alt="Railway gate-controller layout: a single-sided through-hole board with an ATmega328P, HC-05 header, LCD header, servo and sonar connectors."
+                   loading="lazy" width="1400" height="1066">
+              <figcaption>Gate controller &middot; ATmega328P &middot; HC-05, LCD, servo and sonar headers.
+                <a class="pf-case-open" href="assets/img/pcb-railway-gate.png" target="_blank" rel="noreferrer noopener">Open layout &nearr;</a>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="pf-pcb-card-body">
+            <p>
+              Two single-sided boards: an ATtiny45 detector with two IR pairs
+              6.6&nbsp;cm apart and a 44E402 Hall sensor, and an ATmega328P gate
+              controller with HC-05, LCD, servo and HC-SR04 headers. The source
+              board files are not in the archive; these layouts are the 2020
+              project screenshots.
+            </p>
+            <ul class="pf-pcb-specs">
+              <li><strong>Fabrication</strong> Single-sided phenolic/paper board, hand-etched, through-hole</li>
+              <li><strong>Source</strong> EAGLE layout screenshots; board files not archived</li>
+            </ul>
+          </div>
+          <div class="pf-card-links">
+            <a href="#case-railway">Railway-gate case</a>
+          </div>
+        </article>
+
+        <article id="pcb-mudrover" class="pf-pcb-card pf-pcb-card-wide" data-reveal>
+          <header class="pf-pcb-card-head">
+            <div class="pf-pcb-meta">2022 &middot; Mud Rover &middot; two-layer, plus the 2019 single-sided revision</div>
+            <h3>2022 controller + 2019 shield</h3>
+          </header>
+          <div class="pf-pcb-wide-media">
+            <figure class="pf-pcb-figure">
+              <img src="assets/img/pcb-mudrover-main.svg"
+                   alt="EAGLE layout of the 2022 Mud Rover main board: a 65 by 64 millimetre two-layer through-hole board with two ATmega328P, six motor headers, servo and claw headers and a screw terminal."
+                   loading="lazy" width="523" height="513">
+              <figcaption>2022 main board &middot; 65.4 &times; 64.1&nbsp;mm &middot; 32 parts &middot; 29 signals &middot; 8 vias.
+                <a class="pf-case-open" href="assets/img/pcb-mudrover-main.svg" target="_blank" rel="noreferrer noopener">Open layout &nearr;</a>
+              </figcaption>
+            </figure>
+            <figure class="pf-pcb-figure">
+              <img src="assets/img/pcb-mudrover-shield.svg"
+                   alt="EAGLE layout of the 2019 Mud Rover Arduino shield: a 57 by 38 millimetre single-sided through-hole board with two ATmega328P, 4-pin connectors, headers and a screw terminal."
+                   loading="lazy" width="457" height="305">
+              <figcaption>2019 Arduino shield &middot; 57.2 &times; 38.1&nbsp;mm &middot; 33 parts &middot; 47 signals &middot; single-sided.
+                <a class="pf-case-open" href="assets/img/pcb-mudrover-shield.svg" target="_blank" rel="noreferrer noopener">Open layout &nearr;</a>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="pf-pcb-wide-copy">
+            <div>
+              <p>
+                The 2022 controller carries two ATmega328P, two 16&nbsp;MHz
+                crystals, six motor headers, servo and claw headers, a screw
+                terminal and expansion headers. The 2019 Arduino shield is the
+                earlier revision in the same project folder: two more
+                ATmega328P, 4-pin connectors, headers and a screw terminal on a
+                single-sided board.
+              </p>
+              <div class="pf-card-links">
+                <a href="#case-mudrover">Mud Rover 2.0</a>
+                <a href="https://youtu.be/XKvlyCKd_WU" target="_blank" rel="noreferrer noopener">Test drive</a>
+              </div>
+            </div>
+            <ul class="pf-pcb-specs">
+              <li><strong>Routing</strong> Both layouts fully routed; 0 airwires</li>
+              <li><strong>2022 board</strong> Two layers, 8 vias, bottom GND pour</li>
+              <li><strong>2019 shield</strong> Single-sided, 0 vias, bottom GND pour</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <div class="pf-pcb-process" data-reveal>
+        <div>
+          <div class="pf-kicker">In-house fabrication</div>
+          <h3>Schematic to continuity check.</h3>
+          <p>
+            The weather-station boards were made by toner transfer: laser print
+            on glossy paper, heat transfer, chemical etch, drill, solder, then a
+            multimeter check for shorts and opens. The railway boards were
+            hand-etched single-sided boards; the Mud Rover layouts are shown from
+            the EAGLE source.
+          </p>
+        </div>
+        <ol class="pf-pcb-steps">
+          <li><span>01</span>Schematic</li>
+          <li><span>02</span>EAGLE layout</li>
+          <li><span>03</span>Toner transfer</li>
+          <li><span>04</span>Etch + drill</li>
+          <li><span>05</span>Populate + solder</li>
+          <li><span>06</span>Continuity check</li>
+        </ol>
+      </div>
+    </section>
+
     <section id="skills" class="pf-wrap pf-section">
       <div class="pf-section-head" data-reveal>
-        <div class="pf-kicker">03 &mdash; Skills</div>
+        <div class="pf-kicker">04 &mdash; Skills</div>
         <h2>What I reach for.</h2>
       </div>
 
@@ -1065,7 +1289,7 @@
       <div class="pf-split pf-skill" data-reveal>
         <div class="pf-skill-label">Hardware &amp; PCB</div>
         <p>
-          PCB design and fabrication (Eagle, Express PCB); circuit simulation
+          PCB design and fabrication (Altium Designer, Eagle, Express PCB); circuit simulation
           (Proteus, Multisim, PSpice); sensors (BMP180, DHT11, anemometer),
           TFT and SD over SPI, servo/sonar, Bluetooth modules.
         </p>
@@ -1100,7 +1324,7 @@
       <div class="pf-split pf-skill" data-reveal>
         <div class="pf-skill-label">Tools</div>
         <p>
-          Git, SVN, Linux, GNS3, Wireshark, Npcap/libpcap, netmiko,
+          Altium Designer, Git, SVN, Linux, GNS3, Wireshark, Npcap/libpcap, netmiko,
           FastMCP/MCP, Atmel Studio, Simulink, Microsoft Visio, LaTeX.
         </p>
       </div>
@@ -1119,20 +1343,9 @@
       </div>
     </section>
 
-    <figure class="pf-figure pf-figure-band-sm grayscale" data-reveal>
-      <img src="assets/img/weather-pcb.jpg" alt="Fabricated weather-station main board with copper traces and the roll number 1704015." loading="lazy" data-parallax="55" width="885" height="768">
-    </figure>
-    <div class="pf-wrap">
-      <div class="pf-figure-caption" data-reveal>
-        Fabricated main board for the 2022 weather station: etched and
-        drilled in-house from the EAGLE layout.
-        <span class="pf-credit">Project photo</span>
-      </div>
-    </div>
-
     <section id="research" class="pf-wrap pf-section">
       <div class="pf-section-head" data-reveal>
-        <div class="pf-kicker">04 &mdash; Research</div>
+        <div class="pf-kicker">05 &mdash; Research</div>
         <h2>3 papers, before the firmware.</h2>
       </div>
       <ol class="pf-pubs">
@@ -1181,10 +1394,10 @@
       </div>
     </section>
 
-    <section class="pf-wrap pf-section">
+    <section id="education" class="pf-wrap pf-section">
       <div class="pf-columns">
         <div>
-          <div class="pf-column-head" data-reveal>05 &mdash; Education</div>
+          <div class="pf-column-head" data-reveal>06 &mdash; Education</div>
           <div class="pf-edu" data-reveal>
             <h3>B.Sc. in Electronics &amp; Telecommunication Engineering</h3>
             <div class="pf-edu-meta">
@@ -1201,7 +1414,7 @@
           </div>
         </div>
         <div>
-          <div class="pf-column-head" data-reveal>06 &mdash; Notable engagements</div>
+          <div id="engagements" class="pf-column-head" data-reveal>07 &mdash; Notable engagements</div>
           <div class="pf-engagement" data-reveal>
             <span class="pf-engagement-year">2022</span>
             <span>Finalist, bdapps National Hackathon</span>
@@ -1259,7 +1472,7 @@
 
     <section id="contact" class="pf-contact">
       <div class="pf-wrap">
-        <div class="pf-contact-kicker" data-reveal>07 &mdash; Contact</div>
+        <div class="pf-contact-kicker" data-reveal>08 &mdash; Contact</div>
         <h2 data-reveal>Let&rsquo;s talk about your hardest bug.</h2>
         <div class="pf-contact-grid" data-reveal>
           <div>

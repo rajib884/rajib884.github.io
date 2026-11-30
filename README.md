@@ -107,6 +107,55 @@ two-column layout on wide screens (the four-item railway and weather galleries
 use this to make a 2x2 grid). Add `pf-case-figure-span` to a figure to make it
 span both columns, as the device_mcp result-footer figure does.
 
+## Navigation
+
+The left sidebar (a top bar with a Contents menu below 1200 px) lists every
+section and, for Projects and PCB design, each case study and board. It is the
+`<aside class="pf-side">` block at the top of `index.html`; links are plain
+`#id` anchors, and the active item is set by the scroll-spy in
+`assets/js/portfolio.js`. When you add a case study or board, give it an `id`
+and add one `<li>` to the sidebar list.
+
+## PCB section
+
+`#pcb` is a separate section between Projects and Skills. It shows the boards
+themselves (layout, size, fabrication) and links back to each project case
+study instead of repeating the project; project photos live only in the case
+studies, apart from the fabricated weather-station board. It shows seven board
+designs across the STM32G030 DevBoard, railway crossing, weather station and
+Mud Rover builds:
+
+- STM32G030 DevBoard (2026): four-layer Altium Designer board around the
+  STM32G030F6P6, with USB-C and 12 V inputs, a 4.7 V buck, a 3.3 V LDO,
+  jumper-selectable 3.3/4.7 V I2C/UART rails, and SWD/SPI/ADC headers. The
+  inner layers are GND and PWR planes. The Altium project keeps the name
+  `STM32_DevKit`; the public repository is
+  <https://github.com/rajib884/stm32g030-devboard> (MIT). The top and bottom
+  images are Altium renders, not assembled-board photos; the schematic and PCB
+  PDFs are under `assets/docs/`, and the Gerbers/DRC are in the repo's
+  `fabrication/` folder.
+- Weather station (2022): two-layer main and sensor boards, redrawn as SVG
+  from the archived EAGLE 9.6.2 files.
+- Railway crossing (2020): single-sided detector and gate-controller layouts,
+  recolored from the project presentation screenshots; the original `.brd`
+  files are not in the archive.
+- Mud Rover (2022): two-layer controller board, plus the earlier 2019
+  single-sided Arduino shield.
+
+The redrawn EAGLE SVGs use red for bottom copper, pale red for top copper, dark
+red for the ground pour and white for pads. The fabrication strip is documented
+from the ETE 3200 weather-station report; the railway boards were hand-etched.
+The STM32G030 DevBoard uses its original Altium renders.
+
+## PCB documents
+
+- `assets/docs/stm32g030-devboard-schematic.pdf` — three-page schematic PDF
+  from the public repository.
+- `assets/docs/stm32g030-devboard-pcb.pdf` — PCB print PDF from the public
+  repository.
+- The public repository also carries the Altium source, Gerbers, drill files
+  and DRC report under `fabrication/`.
+
 ## Images
 
 - `assets/img/rajibul-hassen.jpg` — portrait supplied by Md. Rajibul Hassen.
@@ -132,6 +181,18 @@ span both columns, as the device_mcp result-footer figure does.
 - `assets/img/weather-main-board.jpg` — assembled weather-station main board.
 - `assets/img/weather-secondary-board.jpg` — assembled sensor board.
 - `assets/img/weather-pcb.jpg` — fabricated main board, EAGLE layout.
+- `assets/img/pcb-weather-main.svg` — weather main board layout, redrawn from EAGLE.
+- `assets/img/pcb-weather-sensor.svg` — weather sensor board layout, redrawn from EAGLE.
+- `assets/img/pcb-railway-detector.png` — railway detector layout, recolored
+  from the 2020 project presentation.
+- `assets/img/pcb-railway-gate.png` — railway gate-controller layout,
+  recolored from the 2020 project presentation.
+- `assets/img/pcb-mudrover-main.svg` — 2022 Mud Rover main board layout.
+- `assets/img/pcb-mudrover-shield.svg` — 2019 Mud Rover Arduino shield layout.
+- `assets/img/pcb-stm32g030-devboard-top.png` — STM32G030 DevBoard top 3D
+  render, from the public repository.
+- `assets/img/pcb-stm32g030-devboard-bottom.png` — STM32G030 DevBoard
+  bottom-copper 2D view, from the public repository.
 - `assets/img/weather-dashboard.jpg` — live Django dashboard.
 - `assets/img/ruet-robotronics-2019.jpg` — official RUET ETE Department photo
   of the Mud Rover team receiving the 2019 2nd runner-up award.
@@ -150,11 +211,17 @@ span both columns, as the device_mcp result-footer figure does.
 
 The railway photos come from the ETE 2200 report and presentation. The weather
 photos and dashboard screenshot come from the 2022 ETE 3200 project report at
-`D:\Class\Class\Project\Project Report\ETE 3200 Project 1704015`. The RUET award
-photo comes from the ETE Department's Robotronics 2019 news item; the two Mud
-Rover photos were supplied by the owner. The certificate scans come from the
-owner's certificate archive; only scans naming Md. Rajibul Hassen are linked. The
-two stock files remain placeholders and are credited in the page.
+`D:\Class\Class\Project\Project Report\ETE 3200 Project 1704015`. The PCB layouts
+are redrawn from the EAGLE files under `ThinkInterviewFiles` and the old EAGLE
+project folder; the railway layout images are from the 2020 presentation. The
+STM32G030 DevBoard images and PDFs come from
+<https://github.com/rajib884/stm32g030-devboard>; its source `PcbDoc` stack is
+Top / PWR / GND / Bottom, and the DRC report's only entries are three
+oversized barrel-jack slots. The RUET award photo comes from the ETE Department's
+Robotronics 2019 news item; the
+two Mud Rover photos were supplied by the owner. The certificate scans come from
+the owner's certificate archive; only scans naming Md. Rajibul Hassen are linked.
+The two stock files remain placeholders and are credited in the page.
 The voltage-protector diagram is original; the two scope captures come from
 the FSMB_Project `test_evidence/` folder. The project is a Proteus
 simulation, not a hardware prototype.

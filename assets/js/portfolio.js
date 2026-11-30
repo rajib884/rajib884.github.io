@@ -19,10 +19,9 @@
   "use strict";
 
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var nav = document.querySelector("[data-nav]");
+  var side = document.querySelector("[data-side]");
   var progress = document.querySelector("[data-progress]");
   var parallax = Array.prototype.slice.call(document.querySelectorAll("[data-parallax]"));
-  var lastY = window.scrollY;
   var ticking = false;
 
   function onScroll() {
@@ -30,15 +29,10 @@
 
     if (progress) {
       var scrollable = document.documentElement.scrollHeight - window.innerHeight;
-      progress.style.width = (scrollable > 0 ? Math.min(100, (y / scrollable) * 100) : 0) + "%";
+      progress.style.setProperty("--p", (scrollable > 0 ? Math.min(100, (y / scrollable) * 100) : 0) + "%");
     }
 
-    // Hide going down, show coming back. The 240px floor keeps it from
-    // disappearing while you are still reading the header.
-    if (nav && !reduced) {
-      nav.classList.toggle("is-hidden", y > 240 && y > lastY);
-    }
-    lastY = y;
+    spy();
 
     if (!reduced && parallax.length && !ticking) {
       ticking = true;
@@ -55,6 +49,45 @@
       var amount = parseFloat(node.dataset.parallax) || 40;
       var offset = (box.top + box.height / 2 - viewport / 2) / viewport;
       node.style.transform = "translateY(" + (-offset * amount).toFixed(1) + "px)";
+    });
+  }
+
+  /* --- sidebar: scroll-spy and the small-screen menu --------------- */
+
+  var links = side ? Array.prototype.slice.call(side.querySelectorAll('.pf-side-list a[href^="#"]')) : [];
+  var spied = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); });
+  var activeIdx = -1;
+
+  function spy() {
+    if (!links.length) return;
+    var line = window.innerHeight * 0.3, found = 0;
+    for (var i = 0; i < spied.length; i++) {
+      if (spied[i] && spied[i].getBoundingClientRect().top <= line) found = i;
+    }
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) found = links.length - 1;
+    if (found === activeIdx) return;
+    activeIdx = found;
+    var open = null;
+    links.forEach(function (a, i) {
+      var on = i === found;
+      a.classList.toggle("is-active", on);
+      if (on) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current");
+      if (on) open = a.parentNode.hasAttribute("data-group") ? a.parentNode : a.parentNode.parentNode.parentNode;
+    });
+    side.querySelectorAll("li[data-group]").forEach(function (g) { g.classList.toggle("is-open", g === open); });
+  }
+
+  var toggle = side && side.querySelector("[data-side-toggle]");
+  if (toggle) {
+    toggle.addEventListener("click", function () {
+      var isOpen = side.classList.toggle("is-open");
+      toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
+    });
+    side.addEventListener("click", function (e) {
+      if (e.target.closest && e.target.closest(".pf-side-list a") && side.classList.contains("is-open")) {
+        side.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+      }
     });
   }
 
