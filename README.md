@@ -18,8 +18,10 @@ Then visit `http://127.0.0.1:8000/`.
 
 GitHub Pages is the simplest free option for this folder.
 
-1. Create a new **public** repository, for example `portfolio`. Do not publish
-   the parent `JobPrep` repository; it contains private and employer material.
+1. Create a new **public** repository named `<your-username>.github.io`, for
+   example `rajib884.github.io`, so Pages serves the site at the account root.
+   Do not publish the parent `JobPrep` repository; it contains private and
+   employer material.
 2. Copy the **contents** of this folder to the root of that repository:
    `index.html`, `assets/`, `.nojekyll`, and this README.
 3. Commit and push to `main`.
@@ -27,9 +29,10 @@ GitHub Pages is the simplest free option for this folder.
 5. Source: **Deploy from a branch**. Branch: `main`. Folder: `/ (root)`.
 6. Save. The site will appear at:
 
-   `https://<your-username>.github.io/portfolio/`
+   `https://<your-username>.github.io/`
 
-The page uses relative paths, so it works at that subpath without changes.
+The page uses relative paths, so it also works from a project subpath if the
+repository is named something else.
 
 ### Custom domain
 
