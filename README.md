@@ -133,11 +133,10 @@ Mud Rover builds:
   jumper-selectable 3.3/4.7 V I2C/UART rails, and SWD/SPI/ADC headers. The
   inner layers are GND and PWR planes. The Altium project keeps the name
   `STM32_DevKit`; the public repository is
-  <https://github.com/rajib884/stm32g030-devboard> (MIT). The top and bottom
-  images are Altium renders, not assembled-board photos; the all-layer
-  composite is exported from the Altium print set. The schematic and PCB layer
-  PDFs are under `assets/docs/`, and the Gerbers/DRC are in the repo's
-  `fabrication/` folder.
+  <https://github.com/rajib884/stm32g030-devboard> (MIT). The 3D render and
+  all-layer composite are Altium exports, not assembled-board photos. The
+  schematic and PCB layer PDFs are under `assets/docs/`, and the Gerbers/DRC
+  are in the repo's `fabrication/` folder.
 - Weather station (2022): two-layer main and sensor boards, redrawn as SVG
   from the archived EAGLE 9.6.2 files.
 - Railway crossing (2020): single-sided detector and gate-controller layouts,
@@ -196,8 +195,6 @@ The STM32G030 DevBoard uses its original Altium renders.
 - `assets/img/pcb-mudrover-shield.svg` — 2019 Mud Rover Arduino shield layout.
 - `assets/img/pcb-stm32g030-devboard-top.png` — STM32G030 DevBoard top 3D
   render, from the public repository.
-- `assets/img/pcb-stm32g030-devboard-bottom.png` — STM32G030 DevBoard
-  bottom-copper 2D view, from the public repository.
 - `assets/img/pcb-stm32g030-devboard-layers.png` — STM32G030 DevBoard
   all-layer composite, derived from the Altium combined export; the eight
   individual plates are in the PCB layer PDF.
