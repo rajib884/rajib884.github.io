@@ -131,7 +131,8 @@ Mud Rover builds:
   inner layers are GND and PWR planes. The Altium project keeps the name
   `STM32_DevKit`; the public repository is
   <https://github.com/rajib884/stm32g030-devboard> (MIT). The top and bottom
-  images are Altium renders, not assembled-board photos; the schematic and PCB
+  images are Altium renders, not assembled-board photos; the all-layer
+  composite is exported from the Altium print set. The schematic and PCB layer
   PDFs are under `assets/docs/`, and the Gerbers/DRC are in the repo's
   `fabrication/` folder.
 - Weather station (2022): two-layer main and sensor boards, redrawn as SVG
@@ -151,8 +152,9 @@ The STM32G030 DevBoard uses its original Altium renders.
 
 - `assets/docs/stm32g030-devboard-schematic.pdf` — three-page schematic PDF
   from the public repository.
-- `assets/docs/stm32g030-devboard-pcb.pdf` — PCB print PDF from the public
-  repository.
+- `assets/docs/stm32g030-devboard-pcb.pdf` — eight-page all-layer print PDF,
+  separating the copper, mask, paste and overlay plates. The single-page
+  composite version is shown on the page as a PNG.
 - The public repository also carries the Altium source, Gerbers, drill files
   and DRC report under `fabrication/`.
 
@@ -193,6 +195,9 @@ The STM32G030 DevBoard uses its original Altium renders.
   render, from the public repository.
 - `assets/img/pcb-stm32g030-devboard-bottom.png` — STM32G030 DevBoard
   bottom-copper 2D view, from the public repository.
+- `assets/img/pcb-stm32g030-devboard-layers.png` — STM32G030 DevBoard
+  all-layer composite, derived from the Altium combined export; the eight
+  individual plates are in the PCB layer PDF.
 - `assets/img/weather-dashboard.jpg` — live Django dashboard.
 - `assets/img/ruet-robotronics-2019.jpg` — official RUET ETE Department photo
   of the Mud Rover team receiving the 2019 2nd runner-up award.

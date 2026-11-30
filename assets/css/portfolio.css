@@ -411,6 +411,20 @@
 }
 .pf-pcb-lead-lower .pf-pcb-specs { margin-top: 0; padding-top: 0; border-top: 0; }
 .pf-pcb-lead-side { display: flex; flex-direction: column; gap: 18px; }
+.pf-pcb-lead-layers {
+  display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: 30px; align-items: start;
+  padding-top: 22px; border-top: 1px solid var(--color-divider);
+}
+.pf-pcb-lead-layers-copy { display: flex; flex-direction: column; gap: 12px; }
+.pf-pcb-lead-layers-copy p {
+  margin: 0; font-size: 13px; line-height: 1.55;
+  color: var(--color-neutral-800); max-width: 46ch;
+}
+.pf-pcb-lead-layers-copy p.pf-pcb-layers-lede {
+  font-size: 15px; line-height: 1.5; color: var(--color-text);
+}
+.pf-pcb-lead-layers-copy .pf-card-links { margin-top: 4px; }
 .pf-pcb-stack {
   display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: 3px 8px;
   padding-top: 12px; border-top: 1px solid var(--color-divider);
@@ -589,7 +603,8 @@
   .pf-case-aside { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pf-pcb-grid { grid-template-columns: minmax(0, 1fr); }
   .pf-pcb-card-wide { grid-column: auto; }
-  .pf-pcb-lead-body, .pf-pcb-lead-lower { grid-template-columns: minmax(0, 1fr); }
+  .pf-pcb-lead-body, .pf-pcb-lead-lower,
+  .pf-pcb-lead-layers { grid-template-columns: minmax(0, 1fr); }
   .pf-pcb-lead-body { gap: 22px; }
   .pf-pcb-process { grid-template-columns: minmax(0, 1fr); gap: 24px; }
 }
